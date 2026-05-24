@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-lg border border-white/5 bg-bg-panel p-4;
+  }
+  .panel-raised {
+    @apply rounded-lg border border-white/10 bg-bg-raised p-4;
+  }
+  .pill {
+    @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+}
